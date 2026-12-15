@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+.venv/
+
+# Build
+build/
+dist/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Static analysis
+.ruff_cache/
+.mypy_cache/
+
+# Environment
+.env
+
+# Generated files
+outputs/
